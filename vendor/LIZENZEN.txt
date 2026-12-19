@@ -1,0 +1,19 @@
+Weintagebuch: Bibliotheken von Dritten (nur für den Schulmodus, werden erst beim Öffnen von "Schule" geladen)
+
+Firebase JS SDK 13.5.1 (vendor/firebase-bundle.js)
+  Google LLC, Lizenz: Apache License 2.0
+  https://github.com/firebase/firebase-js-sdk
+
+jsQR 1.4.0 (vendor/jsqr.js)
+  Cosmo Wider, Lizenz: Apache License 2.0
+  https://github.com/cozmo/jsQR
+
+qrcode-generator 2.0.4 (vendor/qrcode.js)
+  Kazuhiko Arase, Lizenz: MIT
+  https://github.com/kazuhikoarase/qrcode-generator
+
+jsPDF 4.2.1 (vendor/jspdf.js)
+  James Hall und Mitwirkende, Lizenz: MIT
+  https://github.com/parallax/jsPDF
+
+Die vollständigen Lizenztexte stehen in den jeweiligen Projekten (Links oben).

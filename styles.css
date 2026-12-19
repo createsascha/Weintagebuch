@@ -93,3 +93,18 @@ details{margin-top:10px;border:1px solid var(--ln);border-radius:12px;padding:0 
 summary{min-height:48px;display:flex;align-items:center;font-weight:700;cursor:pointer}
 details ol{margin:0 0 8px;padding-left:20px}details li{margin:6px 0}details .sf{margin:0 0 12px}
 .card>.warn{margin-top:0}
+
+/* ===== Schulmodus (gleiche Farben und Bausteine wie die übrige App) ===== */
+.tabs{gap:6px}.tabs .btn{padding:0 4px;font-size:14px;min-height:44px}
+.tbl{overflow-x:auto;margin-top:8px;border:1px solid var(--ln);border-radius:12px;background:var(--cd)}
+.tbl table{border-collapse:collapse;width:100%;font-size:13px}.tbl th,.tbl td{padding:8px 6px;text-align:center;border-bottom:1px solid var(--ln);white-space:nowrap}
+.tbl th:first-child,.tbl td:first-child{text-align:left;position:sticky;left:0;background:var(--cd);max-width:120px;overflow:hidden;text-overflow:ellipsis}.tbl th{font-weight:700;color:var(--mu)}.tbl tbody tr:last-child td{border-bottom:0}.tbl .tot td{font-weight:800}
+.qr{display:block;width:min(260px,70vw);height:auto;margin:10px auto;border-radius:12px;background:#fff}
+.code{font:800 34px var(--hf);letter-spacing:.12em;color:var(--ac);margin:2px 0 6px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--ln);margin-right:8px}.dot.on{background:#4a9b55}
+.card[data-w] .sh>span:first-child{white-space:normal;overflow:visible}
+.card[data-w] .sh>.tag{flex:none;overflow:visible;text-overflow:clip;white-space:nowrap;margin-left:0}
+.card[data-w] .col>.act{margin-top:0}
+.row.grp .s{white-space:normal;overflow:visible;text-overflow:clip}
+/* Version in den Einstellungen: nur gegen versehentliches Markieren beim schnellen Tippen */
+.ver{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
